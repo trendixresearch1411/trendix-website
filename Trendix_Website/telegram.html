@@ -164,6 +164,7 @@
     footer strong { color: #f1f5f9; }
     footer a { color: var(--mint); white-space: nowrap; }
     .warning { padding-top: 10px; border-top: 1px solid var(--navy); }
+    .warning, .disc { font-size: 14px; }
 
     .sticky {
       position: fixed;
@@ -211,7 +212,7 @@
       </div>
 
       <h1>Nifty &amp; BankNifty Research from a <span style="white-space:nowrap">SEBI-Registered</span> Analyst</h1>
-      <p class="lead">Join our official free Telegram channel for daily market insights.</p>
+      <p class="lead">Join our official free Telegram channel for market insights &amp; risk-management learning.</p>
 
       <!-- TELEGRAM LINK 1 of 2 -->
       <a class="cta" id="mainCta" href="https://t.me/TrendixResearch" target="_blank" rel="noopener noreferrer">
@@ -219,13 +220,13 @@
       </a>
       <ul class="trust">
         <li>100% Free Access</li>
-        <li>Daily Nifty &amp; BankNifty Levels</li>
+        <li>Nifty &amp; BankNifty Insights</li>
         <li>No Spam</li>
       </ul>
     </section>
 
     <ul class="points">
-      <li><span aria-hidden="true">📊</span><span>Daily Pre-Market Nifty &amp; BankNifty Key Levels &amp; Chart Insights</span></li>
+      <li><span aria-hidden="true">📊</span><span>Nifty &amp; BankNifty Levels &amp; Chart Insights</span></li>
       <li><span aria-hidden="true">🛡️</span><span>Disciplined Risk-Management &amp; Educational Market Updates</span></li>
       <li><span aria-hidden="true">🏛️</span><span>Data-Driven &amp; Disciplined Research by a SEBI-Registered Analyst</span></li>
     </ul>
@@ -235,8 +236,10 @@
     <footer>
       <p><strong>Trade Name:</strong> TRENDIX RESEARCH | <strong>Proprietor:</strong> Pandya Hitarth Bipinbhai</p>
       <p><strong>SEBI Reg. No.:</strong> INH000032647 | <strong>BSE (RAASB) Enlistment No.:</strong> 7743</p>
-      <p><strong>Office:</strong> 3rd Floor, Office No. 316, Applewood City Mall, Madhuram, Junagadh, Gujarat – 362015 | <strong>Contact:</strong> <a href="tel:+917600509100">+91-7600509100</a></p>
-      <p class="warning"><strong>Standard Warning:</strong> “Investment in securities market are subject to market risks. Read all the related documents carefully before investing. Registration granted by SEBI, enlistment with RAASB (BSE), and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors.”</p>
+      <p><strong>Office:</strong> 3rd Floor, Office No. 316, Apple Wood City Mall, Madhuram, Timbavadi, Junagadh, Gujarat – 362001 | <strong>Contact:</strong> <a href="tel:+917600509100">+91-7600509100</a></p>
+      <p class="warning"><strong>Standard Warning:</strong> “Investment in securities market are subject to market risks. Read all the related documents carefully before investing.”</p>
+      <p class="disc">Registration granted by SEBI, enlistment with BSE and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors.</p>
+      <p><a href="./privacy.html">Privacy Policy</a></p>
     </footer>
   </main>
 
@@ -255,6 +258,19 @@
       new IntersectionObserver(function (e) {
         bar.classList.toggle('on', !e[e.length - 1].isIntersecting);
       }).observe(cta);
+    })();
+  </script>
+  <!-- META PIXEL: paste the Pixel ID between the quotes below. Nothing loads while it is empty. -->
+  <script>
+    (function () {
+      var PIXEL_ID = '';
+      if (!PIXEL_ID) return;
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', PIXEL_ID);
+      fbq('track', 'PageView');
+      document.querySelectorAll('a.cta').forEach(function (a) {
+        a.addEventListener('click', function () { fbq('track', 'Lead'); });
+      });
     })();
   </script>
 </body>
